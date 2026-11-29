@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dear NY · Tus esenciales de New York</title>
+<meta name="description" content="Productos de buen gusto elegidos en New York. Pago por transferencia y atención por Instagram.">
+<meta property="og:title" content="Dear NY · Tus esenciales de New York">
+<meta property="og:description" content="Marcas icónicas elegidas en New York, para toda la familia. Entregas en CABA o retiro en Recoleta.">
+<meta property="og:image" content="https://dearnewyork.github.io/og-dearny.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dearnewyork.github.io/">
+<meta property="og:site_name" content="Dear NY">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F1E8">
+<link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Dear NY">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mr+Dafoe&family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#F6F1E8;--paper:#FBF8F2;--line:#E2D8C6;--ink:#111;--ink2:#3A3329;--muted:#6B5F4E;--red:#C8102E}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+button{font-family:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.script{font-family:'Mr Dafoe',cursive;color:var(--red);font-weight:400}
+.block{font-family:'Archivo Black',sans-serif;letter-spacing:.01em}
+.eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 28px;border:1px solid var(--ink);background:var(--ink);color:var(--ivory);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--red);border-color:var(--red)}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.btn.red{background:var(--red);border-color:var(--red)}
+.btn.red:hover{background:#a50d25;border-color:#a50d25}
+.link{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
+.link:hover{border-bottom-color:var(--red)}
+/* bar + header */
+.bar{background:var(--ink);color:var(--ivory);text-align:center;font-size:11px;letter-spacing:.24em;text-transform:uppercase;padding:10px 16px}
+header{position:sticky;top:0;z-index:30;background:rgba(246,241,232,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo{display:flex;flex-direction:column;line-height:1;text-decoration:none}
+.logo .script{font-size:32px;margin:0 0 -11px 6px}
+.logo .block{font-size:20px;letter-spacing:.04em}
+nav{display:flex;align-items:center;gap:28px}
+nav .link{font-size:11px}
+.cartbtn{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;border:1px solid var(--ink);background:transparent;cursor:pointer;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;color:var(--ink)}
+.badge{background:var(--red);color:var(--ivory);min-width:20px;height:20px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:0;padding:0 5px}
+@media(max-width:760px){nav .link{display:none}.hdr{min-height:64px}}
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:80px}
+.hero h1{margin:0;line-height:.88;font-weight:400}.hero h1 .pre{display:block;font-family:'Archivo Black',sans-serif;color:var(--ink);font-size:clamp(26px,3.4vw,42px);letter-spacing:.02em;margin:0 0 .35em .06em}
+.hero h1 .script{display:block;font-size:clamp(76px,10vw,128px);margin:0 0 -.3em .08em;position:relative}
+.hero h1 .block{display:block;font-size:clamp(54px,8.2vw,106px);letter-spacing:-.01em}
+.hero p{font-size:19px;line-height:1.6;max-width:440px;margin:32px 0 36px;color:var(--ink2)}
+.hero .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:24px}
+.heroimg{position:relative}
+.heroimg img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.seal{position:absolute;left:-14px;bottom:5%;width:108px;height:108px;border-radius:50%;background:var(--red);color:var(--ivory);display:flex;align-items:center;justify-content:center;text-align:center;font-size:10px;letter-spacing:.18em;text-transform:uppercase;line-height:1.5;transform:rotate(-10deg)}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:36px;padding-top:44px;padding-bottom:56px}.seal{left:auto;right:8px;bottom:-18px;width:92px;height:92px;font-size:9px}}
+/* perks */
+.perks{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.perks .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 32px;padding-top:26px;padding-bottom:26px}
+.perk{display:flex;gap:12px;align-items:center}
+.perk b{display:block;font-size:13px;font-weight:600}
+.perk span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.perk svg{flex:none}
+@media(max-width:860px){.perks .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* products */
+#productos{background:var(--paper)}
+.sechead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:36px}
+.sechead .script{font-size:44px;line-height:1}
+.sechead h2{margin:0;font-size:44px}
+.count{font-size:13px;color:var(--muted);margin-top:8px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.pill{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #CFC3AE;background:transparent;color:var(--ink2);font-size:11px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.pill:hover{border-color:var(--ink)}
+.pill[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:48px 24px;padding-bottom:96px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 14px}}
+.card{display:flex;flex-direction:column;gap:10px}
+.ph{position:relative;aspect-ratio:1;background:var(--ivory);overflow:hidden;cursor:zoom-in;border:0;padding:0;width:100%}
+.ph img{width:100%;height:100%;object-fit:cover;transition:opacity .45s ease,transform .6s ease}
+.ph .alt{position:absolute;inset:0;opacity:0}
+@media(hover:hover){.card:hover .ph .alt{opacity:1}.card:hover .ph img{transform:scale(1.02)}}
+.new{position:absolute;top:10px;left:10px;color:var(--red);border:1px solid var(--red);background:var(--ivory);font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:4px 8px}
+.cat{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#8A7C66}
+.card h3{font-size:15px;font-weight:500;margin:2px 0 0;line-height:1.35}
+.price{font-size:14px;color:var(--ink2)}
+.card .btn{min-height:44px;padding:0 10px;font-size:11px;font-weight:500;margin-top:4px}
+@media(max-width:760px){.card h3{font-size:14px}.card .btn{font-size:10px;letter-spacing:.14em}}
+/* how */
+.how{padding-top:96px;padding-bottom:24px}
+.how .script{font-size:44px;line-height:1}
+.how h2{margin:0 0 40px;font-size:40px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.steps li{border-top:1px solid var(--ink);padding-top:20px;display:flex;gap:18px}
+.steps .n{font-family:'Archivo Black';font-size:28px;color:var(--red);line-height:1}
+.steps b{display:block;font-size:16px;margin-bottom:6px}
+.steps p{margin:0;font-size:14px;line-height:1.6;color:var(--ink2)}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-top:96px;padding-bottom:96px}
+.about .script{font-size:44px;line-height:1}
+.about h2{margin:0 0 20px;font-size:40px}
+.about p{font-size:17px;line-height:1.7;color:var(--ink2);margin:0;max-width:520px}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.vals div{border-top:2px solid var(--ink);padding-top:14px}
+.vals div:last-child{border-color:var(--red)}
+.vals b{font-family:'Archivo Black';font-size:15px;font-weight:400}
+.vals span{display:block;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.5}
+@media(max-width:860px){.about{grid-template-columns:1fr;padding-top:64px;padding-bottom:64px}}
+/* contact */
+.contact{background:var(--red);color:var(--ivory)}
+.contact .wrap{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between;padding-top:64px;padding-bottom:64px}
+.contact .script{color:var(--ivory);font-size:44px;line-height:1}
+.contact .block{font-size:30px;margin-top:4px}
+.contact p{font-size:15px;margin:10px 0 0;opacity:.92}
+.contact .btns{display:flex;flex-wrap:wrap;gap:12px}
+.contact .btn{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
+.contact .btn:hover{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.contact .btn.line{background:transparent;color:var(--ivory);border-color:var(--ivory)}
+footer{background:var(--ink);color:#CFC6B5}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:40px;padding-bottom:40px;font-size:12px}
+footer .logo .script{color:#E5484D;font-size:28px;margin-bottom:-10px}
+footer .logo .block{color:var(--ivory);font-size:18px}
+footer a{color:#CFC6B5}
+.wa{position:fixed;right:18px;bottom:18px;z-index:35;height:52px;padding:0 20px 0 16px;gap:10px;border-radius:26px;background:var(--red);color:var(--ivory);display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;box-shadow:0 8px 22px rgba(17,17,17,.22);border:1px solid rgba(246,241,232,.35);transition:background .2s,transform .2s}.wa:hover{background:var(--ink);transform:translateY(-2px)}
+/* overlays */
+.ov{position:fixed;inset:0;z-index:50;background:rgba(17,17,17,.5);display:none}
+.ov.open{display:flex}
+.modal{margin:auto;background:var(--ivory);width:calc(100% - 32px);max-width:1040px;max-height:calc(100vh - 32px);overflow:auto;display:grid;grid-template-columns:1.15fr 1fr;position:relative}
+.modal .x,.drawer .x{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:var(--ivory);font-size:22px;cursor:pointer;z-index:2}
+.gal{padding:16px;display:flex;flex-direction:column;gap:10px}
+.main{position:relative;aspect-ratio:1}
+.main img{width:100%;height:100%;object-fit:cover}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border:0;background:rgba(246,241,232,.92);font-size:22px;cursor:pointer}
+.nav.p{left:8px}.nav.n{right:8px}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap}
+.thumbs button{width:68px;height:68px;padding:0;border:2px solid transparent;background:var(--ivory);cursor:pointer}
+.thumbs button[aria-current=true]{border-color:var(--ink)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.info{padding:48px 32px 32px;display:flex;flex-direction:column;gap:14px}
+.info h2{font-family:'Archivo Black';font-weight:400;font-size:28px;line-height:1.15;margin:0}
+.info .price{font-size:20px}
+.info small{font-size:13px;color:var(--muted);line-height:1.6}
+.info .script{font-size:30px;margin-top:auto;padding-top:24px}
+@media(max-width:760px){.modal{grid-template-columns:1fr}.info{padding:8px 20px 24px}}
+.ov.side{justify-content:flex-end}
+.drawer{background:var(--ivory);width:100%;max-width:440px;height:100%;display:flex;flex-direction:column;position:relative}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--line)}
+.dh .block{font-size:20px}
+.dh .x{position:static}
+.db{flex:1;overflow:auto;padding:8px 24px}
+.df{padding:20px 24px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.line{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid #E8DFCF;align-items:center}
+.line img{width:72px;height:72px;object-fit:cover;flex:none}
+.line b{font-size:14px;font-weight:600}
+.sizes{display:flex;flex-direction:column;gap:8px}
+.sizes .eyebrow{margin:0}
+.szrow{display:flex;flex-wrap:wrap;gap:8px}
+.sz{min-width:48px;height:40px;padding:0 12px;border:1px solid var(--ink);background:transparent;cursor:pointer;font:inherit;font-size:13px}
+.sz[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.sz:disabled{border-color:#D9CFBE;color:#B9AE9C;text-decoration:line-through;cursor:not-allowed}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.soldtag{position:absolute;top:10px;left:10px;background:var(--ink);color:var(--paper);font-size:10px;letter-spacing:.16em;text-transform:uppercase;padding:6px 10px}
+.ph{position:relative}
+.qty button:disabled{opacity:.3;cursor:not-allowed}
+.qty{display:flex;align-items:center;gap:4px;margin-top:8px}
+.qty button{width:32px;height:32px;border:1px solid var(--ink);background:transparent;cursor:pointer}
+.qty span{width:28px;text-align:center;font-size:14px}
+.row{display:flex;justify-content:space-between;font-size:15px}
+.muted{font-size:12px;color:var(--muted)}
+.empty{color:var(--muted);text-align:center;padding:40px 0}
+.textbtn{background:transparent;border:0;min-height:44px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:underline;cursor:pointer}
+form.co{display:flex;flex-direction:column;gap:14px;padding:20px 0}
+.co .eyebrow{margin-top:6px}
+.co label{display:flex;flex-direction:column;gap:6px;font-size:13px}
+.co input[type=text],.co input[type=tel]{font:inherit;padding:12px;border:1px solid #CFC3AE;background:var(--paper)}
+.opt{flex-direction:row!important;align-items:center;gap:10px!important;font-size:14px!important;padding:12px;border:1px solid #CFC3AE}
+.pay{background:var(--paper);border:1px solid #CFC3AE;padding:16px;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.pay div{display:flex;justify-content:space-between;gap:12px}
+.pay span{color:var(--muted)}
+.done{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px;gap:12px}
+.done .script{font-size:56px;line-height:1}
+.info .desc{font-size:15px;line-height:1.6;color:var(--ink2);margin:0}.contact .btns .btn{padding:0 28px;min-height:52px;white-space:nowrap}.contact .btns .btn.line{padding:0 28px}@media(max-width:600px){.contact .btns{flex-direction:column;width:100%}.contact .btns .btn{width:100%}}
+.logo{display:inline-flex!important;flex-direction:column;align-items:center}.logo .script{transform:rotate(-8deg);margin:0 0 -.12em 0!important;position:relative;z-index:1;line-height:.8}
+.hero h1{display:inline-flex;flex-direction:column;align-items:center}.hero h1 .pre{align-self:flex-start}.hero h1 .script{transform:rotate(-8deg);margin:0 0 -.12em 0!important;line-height:.8;z-index:1}.hero h1 .block{white-space:nowrap}
+.hero h1 .block{font-size:clamp(42px,5.6vw,74px)!important}.hero h1 .script{font-size:clamp(88px,11.8vw,156px)!important}
+header .logo .script{font-size:42px!important;margin-bottom:-5px!important}header .logo .block{font-size:19px!important}
+@media(max-width:600px){header .logo .script{font-size:36px!important;margin-bottom:-4px!important}header .logo .block{font-size:16px!important}}
+.logoimg{display:block;height:42px;width:auto}footer .logoimg{height:48px}.hero h1{align-items:flex-start!important}.herologo{display:block;width:clamp(290px,40vw,560px);height:auto;margin-left:-4px}
+@media(max-width:600px){.logoimg{height:34px}}
+.cuo{display:block;font-size:12px;color:var(--red);margin-top:4px;letter-spacing:.01em;font-weight:500}#dPrice .cuo{font-size:14px;margin-top:6px}.cuonote{display:none;font-size:13px;color:var(--red);font-weight:500;margin-bottom:8px}#mpOpt input:disabled{cursor:not-allowed}
+.done .btn{padding:0 32px!important;min-height:52px;width:100%;max-width:300px;white-space:nowrap}
+.done .btn.line{border:1px solid var(--ink)!important;background:transparent}.done{gap:14px}
+.card>.btn{margin-top:auto!important}.card>div:not(.ph){flex:0 0 auto}
+.cuoband{flex-basis:100%;margin:0 0 4px;padding:12px 16px;border:1px solid var(--red);color:var(--red);font-size:13px;line-height:1.5;letter-spacing:.01em}.cuoband b{font-weight:600}
+</style>
+</head>
+<body>
+<div class="bar"><b style="color:#FF6B6B;font-weight:600">¡Especial Navidad!</b> · Desde $150.000: 3 cuotas sin interés o tarjeta de crédito · Entregas en CABA o retiro en Recoleta</div>
+<header><div class="wrap hdr">
+<a class="logo" href="#inicio" aria-label="Dear NY, inicio"><img class="logoimg" src="logo-dearny.png" alt="Dear NEW YORK" width="900" height="281"></a>
+<nav>
+<a class="link" href="#productos">Productos</a>
+<a class="link" href="#como-comprar">Cómo comprar</a>
+<a class="link" href="#nosotros">Nosotros</a>
+<a class="link" href="#contacto">Contacto</a>
+<button class="cartbtn" id="openCart" aria-label="Abrir carrito"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Carrito <span class="badge" id="count">0</span></button>
+</nav>
+</div></header>
+
+<main>
+<section id="inicio" class="wrap hero">
+<div>
+<div class="eyebrow" style="margin-bottom:28px;color:#C8102E">¡Especial Navidad!</div>
+<h1><span class="pre">Regalá</span><img class="herologo" src="logo-dearny.png" alt="Dear NEW YORK" width="900" height="281"></h1>
+<p>Esenciales para toda la familia. Cosas de buen gusto, elegidas una por una en New York.</p>
+<div class="ctas"><a class="btn" href="#productos">Ver productos</a><a class="link" href="#como-comprar">Cómo comprar →</a></div>
+</div>
+<div class="heroimg"><img src="img/dearny_navidad_hero3.jpg" alt="Bolsa de regalo Dear NY con balerinas de lentejuelas bordó" width="1200" height="1200"></div>
+</section>
+
+<section class="perks" aria-label="Por qué Dear NY"><div class="wrap">
+<div class="perk"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-7-4.5-7-11a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 6.5-7 11-7 11z"/></svg><div><b>Elegido en New York</b><span>Cada producto, uno por uno</span></div></div>
+<div class="perk"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="1.5" aria-hidden="true"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><div><b>Originales</b><span>Nuevos, con su etiqueta</span></div></div>
+<div class="perk"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="1.5" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="1"/><path d="M3 10h18"/></svg><div><b>3 cuotas sin interés</b><span>Tarjeta o cuotas desde $150.000</span></div></div>
+<div class="perk"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg><div><b>Atención por Instagram</b><span>Te respondemos personalmente</span></div></div>
+</div></section>
+
+<section id="productos"><div class="wrap" style="padding-top:80px">
+<div class="sechead">
+<div><div class="script">Lo nuevo</div><h2 class="block">PRODUCTOS</h2><div class="count" id="shownCount"></div></div>
+<div class="cuoband"><b>3 cuotas sin interés</b> o tarjeta de crédito en compras desde $150.000 · Por debajo, pago por transferencia</div>
+<div class="filters" id="filters" role="group" aria-label="Filtrar por categoría"></div>
+</div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="como-comprar" class="wrap how">
+<div class="script">Fácil,</div><h2 class="block">CÓMO COMPRAR</h2>
+<ol class="steps">
+<li><span class="n">1</span><div><b>Elegí tus productos</b><p>Sumalos al carrito y tocá "Iniciar compra".</p></div></li>
+<li><span class="n">2</span><div><b>Pagá como prefieras</b><p>Por transferencia: el alias aparece al finalizar la compra. Desde $150.000 también con tarjeta o en 3 cuotas sin interés: te mandamos el link de Mercado Pago por Instagram.</p></div></li>
+<li><span class="n">3</span><div><b>Mandanos el pedido</b><p>Lo mandás por mensaje directo de Instagram. Sumá el comprobante y lo preparamos.</p></div></li>
+</ol>
+</section>
+
+<section id="nosotros" class="wrap about">
+<div><div class="script">Hola,</div><h2 class="block">SOMOS DEAR NY</h2>
+<p>Recorremos New York buscando lo que nos gusta: piezas lindas, útiles y de marcas icónicas de allá. Lo traemos para que tengas tus esenciales de New York acá.</p></div>
+<div class="vals"><div><b>ELEGIDO</b><span>Cada producto, seleccionado en New York.</span></div><div><b>ORIGINAL</b><span>Marcas icónicas, con sus etiquetas.</span></div><div><b>ENTREGA EN CABA</b><span>O retiro en Recoleta. Lo coordinamos por Instagram.</span></div></div>
+</section>
+
+<section id="contacto" class="contact"><div class="wrap">
+<div><div class="script">¿Alguna pregunta?</div><div class="block">ESCRIBINOS</div><p>Talles, stock, entregas en CABA o retiro en Recoleta: te respondemos por Instagram.</p></div>
+<div class="btns">
+<a class="btn" href="https://ig.me/m/dear.newyork_" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg>Enviar mensaje</a>
+<a class="btn line" href="https://instagram.com/dear.newyork_" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg>@dear.newyork_</a>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="logo"><img class="logoimg" src="logo-dearny-claro.png" alt="Dear NEW YORK" width="900" height="281"></div>
+<div style="display:flex;flex-wrap:wrap;gap:24px"><span>Entregas en CABA · Retiro en Recoleta</span><span>Transferencia · Desde $150.000: tarjeta o 3 cuotas sin interés</span><a href="https://instagram.com/dear.newyork_" target="_blank" rel="noopener">Instagram</a></div>
+<div style="letter-spacing:.16em;text-transform:uppercase;font-size:11px">from New York with love · Argentina</div>
+</div></footer>
+
+<a class="wa" href="https://ig.me/m/dear.newyork_" aria-label="Escribinos por Instagram" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Escribinos</span></a>
+
+<div class="ov" id="detail" role="dialog" aria-modal="true" aria-labelledby="dName">
+<div class="modal">
+<button class="x" data-close aria-label="Cerrar">✕</button>
+<div class="gal"><div class="main"><img id="dMain" alt=""><button class="nav p" id="dPrev" aria-label="Foto anterior">‹</button><button class="nav n" id="dNext" aria-label="Foto siguiente">›</button></div><div class="thumbs" id="dThumbs"></div></div>
+<div class="info"><div class="eyebrow" id="dCat"></div><h2 id="dName"></h2><div class="price" id="dPrice"></div><p class="desc" id="dDesc"></p><div class="sizes" id="dSizes"></div><small>Pago por transferencia · Desde $150.000: tarjeta o 3 cuotas sin interés</small><button class="btn" id="dAdd">Agregar al carrito</button><a class="link" id="dAsk" href="#" target="_blank" rel="noopener" style="align-self:flex-start">Consultar por Instagram</a><div class="script">from New York with love</div></div>
+</div>
+</div>
+
+<div class="ov side" id="cart" role="dialog" aria-modal="true" aria-label="Carrito">
+<aside class="drawer">
+<div class="dh"><div class="block" id="cTitle">TU CARRITO</div><button class="x" data-close aria-label="Cerrar">✕</button></div>
+<div id="stepCart" style="display:flex;flex-direction:column;flex:1;min-height:0">
+<div class="db" id="lines"></div>
+<div class="df"><div class="row"><span>Subtotal</span><b id="sub"></b></div><div class="cuonote" id="cuoNote"></div><div class="muted">Entregamos en CABA o podés retirar en Recoleta. Se coordina en el siguiente paso.</div><button class="btn red" id="toCheckout">Iniciar compra</button><button class="textbtn" data-close>Seguir comprando</button></div>
+</div>
+<div id="stepCheckout" style="display:none;flex-direction:column;flex:1;min-height:0">
+<div class="db"><form class="co" id="co" onsubmit="return false">
+<div class="eyebrow">1. Tus datos</div>
+<label>Nombre y apellido<input type="text" id="fName" autocomplete="name"></label>
+<label>Teléfono<input type="tel" id="fPhone" autocomplete="tel"></label>
+<div class="eyebrow">2. Entrega</div>
+<label class="opt"><input type="radio" name="env" value="envio" checked> Entrega en CABA · a coordinar</label>
+<label class="opt"><input type="radio" name="env" value="retiro"> Retiro en Recoleta · Gratis</label>
+<label id="addrWrap">Dirección y barrio (CABA)<input type="text" id="fAddr" autocomplete="street-address"></label>
+<div class="eyebrow">3. Forma de pago</div>
+<label class="opt"><input type="radio" name="pago" value="transf" checked> Transferencia</label>
+<label class="opt" id="cardOpt"><input type="radio" name="pago" value="tarjeta"> <span id="cardLbl">Tarjeta de crédito o débito · 1 pago (Mercado Pago)</span></label>
+<label class="opt" id="mpOpt"><input type="radio" name="pago" value="mp"> <span id="mpLbl">3 cuotas sin interés (Mercado Pago)</span></label>
+<div class="pay" id="payBox"><div><span>Alias</span><b>taza.verde.sol</b></div><div><span>Total a transferir</span><b id="tot"></b></div></div>
+<p id="payHelp" style="font-size:13px;line-height:1.5;color:var(--ink2);margin:0">Transferí el total al alias taza.verde.sol. Al tocar el botón copiamos tu pedido y se abre Instagram: pegalo en el chat junto con el comprobante y preparamos tu compra.</p>
+</form></div>
+<div class="df"><a class="btn red" id="send" href="#" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg>Enviar pedido por Instagram</a><button class="textbtn" id="backCart">Volver al carrito</button></div>
+</div>
+<div id="stepDone" class="done" style="display:none"><div class="script">¡Casi listo!</div><div class="block" style="font-size:22px">TU PEDIDO ESTÁ COPIADO</div><p style="color:var(--ink2);font-size:15px;line-height:1.6;max-width:320px">Pegalo en el chat de Instagram que se abrió y envialo. Si pagaste por transferencia, sumá el comprobante. ¡Gracias por elegirnos! 🤍</p><a class="btn line" href="https://ig.me/m/dear.newyork_" target="_blank" rel="noopener">Abrir Instagram</a><button class="btn" id="finish">Volver a la tienda</button></div>
+</aside>
+</div>
+
+<script>
+const CATS=["Todo", "Calzado", "Pantuflas", "Pijamas", "Ropa", "Medias", "Carteras", "Accesorios", "Lentes", "Casa", "Dulces"];
+const P=[{"id": "aros-zara", "desc": "Aros Zara grandes con forma de estallido: tiras negras con strass grises brillantes que salen desde el centro. Súper statement, ideales para las fiestas y la noche. Nuevos en su cartón.", "name": "Aros Zara estallido negros", "cat": "Accesorios", "price": 169000, "isNew": true, "photos": ["img/dearny_aros-zara_puesto.jpg", "img/dearny_aros-zara_01.jpg", "img/dearny_aros-zara_02.jpg"], "stock": 1}, {"id": "bolso-zara-saten-negro", "desc": "Bolso de mano Zara en satén negro, con fruncido y cierre de cordón. Asas finas para llevar en la mano o la muñeca. Ideal para salir de noche.", "name": "Bolso Zara satén negro", "cat": "Carteras", "price": 150000, "isNew": true, "photos": ["img/dearny_bolso-zara-saten-negro_puesto.jpg", "img/dearny_bolso-zara-saten-negro_puesto2.jpg", "img/dearny_bolso-zara-saten-negro_01.jpg", "img/dearny_bolso-zara-saten-negro_02.jpg", "img/dearny_bolso-zara-saten-negro_03.jpg", "img/dearny_bolso-zara-saten-negro_06.jpg"], "stock": 1}, {"id": "fundas-almohadon-hm", "desc": "Funda de almohadón H&M Home, gris claro con rayas blancas y negras y vivo negro en el borde. Con cierre. Algodón con 20% de algodón reciclado.", "name": "Funda de almohadón rayada", "cat": "Casa", "price": 89000, "isNew": true, "photos": ["img/dearny_fundas-almohadon-hm_puesto.jpg", "img/dearny_fundas-almohadon-hm_ambiente.jpg", "img/dearny_fundas-almohadon-hm_01.jpg", "img/dearny_fundas-almohadon-hm_02.jpg"], "stock": 2}, {"id": "mantel-hm-home", "desc": "Mantel H&M Home rayado celeste grisáceo con rayas blancas y azul marino. Medida 150 x 240 cm. Algodón (20% reciclado). Nuevo con etiqueta.", "name": "Mantel rayado", "cat": "Casa", "price": 135000, "isNew": true, "photos": ["img/dearny_mantel-hm-home_puesto.jpg", "img/dearny_mantel-hm-home_ambiente.jpg", "img/dearny_mantel-hm-home_01.jpg", "img/dearny_mantel-hm-home_02.jpg"], "stock": 2}, {"id": "repasadores-williams-sonoma-negro", "desc": "Set de 4 repasadores de cocina Williams Sonoma, de algodón 100%, blancos con la franja con el logo de la marca en negro. Nuevos con etiqueta. Ideales para regalar.", "name": "Repasadores Williams Sonoma negro x4", "cat": "Casa", "price": 139000, "isNew": true, "photos": ["img/dearny_repasadores-williams-sonoma-negro_puesto.jpg", "img/dearny_repasadores-williams-sonoma-negro_ambiente.jpg", "img/dearny_repasadores-williams-sonoma-negro_01.jpg", "img/dearny_repasadores-williams-sonoma-negro_02.jpg"], "stock": 1}, {"id": "repasadores-williams-sonoma-taupe", "desc": "Set de 4 repasadores de cocina Williams Sonoma, de algodón 100%, blancos con la franja con el logo de la marca en gris topo. Nuevos con etiqueta. Ideales para regalar.", "name": "Repasadores Williams Sonoma gris topo x4", "cat": "Casa", "price": 139000, "isNew": true, "photos": ["img/dearny_repasadores-williams-sonoma-taupe_puesto.jpg", "img/dearny_repasadores-williams-sonoma-taupe_ambiente.jpg", "img/dearny_repasadores-williams-sonoma-taupe_01.jpg", "img/dearny_repasadores-williams-sonoma-taupe_02.jpg"], "stock": 1}, {"id": "repasadores-williams-sonoma-azul", "desc": "Set de 4 repasadores de cocina Williams Sonoma, de algodón 100%, blancos con la franja con el logo de la marca en azul marino. Nuevos con etiqueta. Ideales para regalar.", "name": "Repasadores Williams Sonoma azul marino x4", "cat": "Casa", "price": 139000, "isNew": true, "photos": ["img/dearny_repasadores-williams-sonoma-azul_puesto.jpg", "img/dearny_repasadores-williams-sonoma-azul_ambiente.jpg", "img/dearny_repasadores-williams-sonoma-azul_01.jpg", "img/dearny_repasadores-williams-sonoma-azul_02.jpg"], "stock": 1}, {"id": "individuales-laura-ashley-x4", "desc": "Set de 4 individuales Laura Ashley DUROS y rígidos, con base de corcho: no son de tela ni finitos, son placas firmes que protegen la mesa del calor. Estampado botánico de flores y pájaros en tonos tierra sobre fondo blanco.", "name": "Individuales Laura Ashley x4", "cat": "Casa", "price": 99000, "isNew": true, "photos": ["img/dearny_individuales-laura-ashley-x4_puesto.jpg", "img/dearny_individuales-laura-ashley-x4_puesto2.jpg", "img/dearny_individuales-laura-ashley-x4_ambiente.jpg", "img/dearny_individuales-laura-ashley-x4_01.jpg", "img/dearny_individuales-laura-ashley-x4_02.jpg"], "stock": 2}, {"id": "balerinas-lentejuelas-bordo", "desc": "Balerinas de lentejuelas bordó, punta redondeada y suela plana. Ideales para las fiestas.", "name": "Balerinas lentejuelas bordó", "cat": "Calzado", "price": 185000, "isNew": true, "photos": ["img/dearny_balerinas-lentejuelas-bordo_puesto.jpg", "img/dearny_balerinas-lentejuelas-bordo_01.jpg", "img/dearny_balerinas-lentejuelas-bordo_02.jpg", "img/dearny_balerinas-lentejuelas-bordo_03.jpg", "img/dearny_balerinas-lentejuelas-bordo_04.jpg", "img/dearny_balerinas-lentejuelas-bordo_05.jpg"], "sizes": {"40": 1}, "sizeScale": "shoe"}, {"id": "balerinas-medallon-camel", "desc": "Balerinas de gamuza camel con medallón dorado martillado al frente. Punta redondeada y suela plana.", "name": "Balerinas medallón camel", "cat": "Calzado", "price": 129000, "isNew": true, "photos": ["img/dearny_balerinas-medallon-camel_puesto.jpg", "img/dearny_balerinas-medallon-camel_01.jpg", "img/dearny_balerinas-medallon-camel_02.jpg", "img/dearny_balerinas-medallon-camel_03.jpg", "img/dearny_balerinas-medallon-camel_04.jpg"], "sizes": {"39": 1}, "sizeScale": "shoe"}, {"id": "balerinas-medallon-negras", "desc": "Balerinas negras de cuero sintético con medallón dorado martillado al frente. Punta redondeada y suela plana.", "name": "Balerinas medallón negras", "cat": "Calzado", "price": 129000, "isNew": false, "photos": ["img/dearny_balerinas-medallon-negras_puesto.jpg", "img/dearny_balerinas-medallon-negras_01.jpg", "img/dearny_balerinas-medallon-negras_02.jpg", "img/dearny_balerinas-medallon-negras_03.jpg", "img/dearny_balerinas-medallon-negras_04.jpg"], "sizes": {"39": 1}, "sizeScale": "shoe"}, {"id": "balerinas-negras", "desc": "Balerinas negras de gamuza con puntera de charol y moñito al frente. Suela plana y cómoda.", "name": "Balerinas negras con moño", "cat": "Calzado", "price": 110000, "isNew": true, "photos": ["img/dearny_balerinas-negras_puesto.jpg", "img/dearny_balerinas-negras_01.jpg", "img/dearny_balerinas-negras_02.jpg", "img/dearny_balerinas-negras_03.jpg", "img/dearny_balerinas-negras_04.jpg"], "sizes": {"38": 1, "39": 1}, "sizeScale": "shoe"}, {"id": "balerinas-red-negras", "desc": "Balerinas negras de red con brillitos y moñito al frente. Horma ancha (wide fit).", "name": "Balerinas red negras", "cat": "Calzado", "price": 149000, "isNew": false, "photos": ["img/dearny_balerinas-red-negras_puesto.jpg", "img/dearny_balerinas-red-negras_01.jpg", "img/dearny_balerinas-red-negras_02.jpg", "img/dearny_balerinas-red-negras_03.jpg"], "sizeScale": "shoe", "sizes": {"39": 1}}, {"id": "balerinas-saten-marron", "desc": "Balerinas de satén marrón chocolate con moñito al frente. Horma ancha (wide fit).", "name": "Balerinas satén marrón", "cat": "Calzado", "price": 99000, "isNew": false, "photos": ["img/dearny_balerinas-saten-marron_puesto.jpg", "img/dearny_balerinas-saten-marron_01.jpg", "img/dearny_balerinas-saten-marron_03.jpg", "img/dearny_balerinas-saten-marron_04.jpg"], "sizeScale": "shoe", "sizes": {"38": 1}}, {"id": "campera-primark-blanca", "desc": "Campera Primark acolchada blanca, con matelassé en ondas. Capucha con cordón regulable, broches a presión al frente y en los puños, y dos bolsillos. Liviana y abrigada.", "name": "Campera acolchada blanca", "cat": "Ropa", "price": 219000, "isNew": true, "photos": ["img/dearny_campera-primark-blanca_puesto.jpg", "img/dearny_campera-primark-blanca_espalda.jpg", "img/dearny_campera-primark-blanca_01b.jpg"], "sizes": {"S": 1}, "sizeScale": "let"}, {"id": "campera-primark-khaki", "desc": "Campera Primark acolchada color khaki, con matelassé en ondas. Cuello alto, cierre al frente y bolsillos. Liviana y resistente a la lluvia (shower resistant). Nueva con etiqueta.", "name": "Campera acolchada khaki", "cat": "Ropa", "price": 179000, "isNew": true, "photos": ["img/dearny_campera-primark-khaki_puesto.jpg", "img/dearny_campera-primark-khaki_espalda.jpg", "img/dearny_campera-primark-khaki_01.jpg", "img/dearny_campera-primark-khaki_03.jpg"], "sizeScale": "let", "sizes": {"XS": 1}}, {"id": "chaleco-chocolate", "desc": "Chaleco Primark acolchado color chocolate, con matelassé en ondas. Cuello alto, cierre al frente y aberturas laterales. Liviano y resistente a la lluvia (shower resistant). Nuevo con etiqueta.", "name": "Chaleco acolchado chocolate", "cat": "Ropa", "price": 139000, "isNew": true, "photos": ["img/dearny_chaleco-chocolate_puesto.jpg", "img/dearny_chaleco-chocolate_espalda.jpg", "img/dearny_chaleco-chocolate_01.jpg", "img/dearny_chaleco-chocolate_02.jpg"], "sizeScale": "let", "sizes": {"M": 1}}, {"id": "chaleco-beige", "desc": "Chaleco Primark acolchado color beige camel, con matelassé en ondas. Cuello alto, cierre con broches ocultos y aberturas laterales. Liviano y resistente a la lluvia (shower resistant). Nuevo con etiqueta.", "name": "Chaleco acolchado beige", "cat": "Ropa", "price": 139000, "isNew": true, "photos": ["img/dearny_chaleco-beige_puesto.jpg", "img/dearny_chaleco-beige_espalda.jpg", "img/dearny_chaleco-beige_01.jpg", "img/dearny_chaleco-beige_02.jpg"], "sizeScale": "let", "sizes": {"S": 1}}, {"id": "camisa-gap", "desc": "Blusa Gap sin mangas, rayada celeste y blanco, con bordado inglés en el escote y las sisas. Botones al frente, lazo en el cuello y volado elastizado en la cintura.", "name": "Blusa Gap rayada celeste", "cat": "Ropa", "price": 179000, "isNew": true, "photos": ["img/dearny_camisa-gap_puesto.jpg", "img/dearny_camisa-gap_espalda.jpg", "img/dearny_camisa-gap_01.jpg", "img/dearny_camisa-gap_02.jpg"], "sizeScale": "let", "sizes": {"L": 1}}, {"id": "collar-perlas-cruces", "desc": "Collar dorado de tres vueltas con perlitas: una cruz chica de perlas y una cruz grande de perlas al final de la vuelta larga, en forma de Y. Cierre con extensor regulable. Nuevo en su cartón.", "name": "Collar triple con perlas y cruces", "cat": "Accesorios", "price": 90000, "isNew": true, "photos": ["img/dearny_collar-perlas-cruces_puesto.jpg", "img/dearny_collar-perlas-cruces_01.jpg", "img/dearny_collar-perlas-cruces_02.jpg", "img/dearny_collar-perlas-cruces_03.jpg"], "stock": 2}, {"id": "collar-hm-doble-cadena", "desc": "Collar H&M de dos vueltas en dorado: una cadena fina con bolitas y una cadena plana tipo serpiente. Cierre con extensor regulable.", "name": "Collar doble cadena", "cat": "Accesorios", "price": 109000, "isNew": true, "photos": ["img/dearny_collar-hm-doble-cadena_puesto.jpg", "img/dearny_collar-hm-doble-cadena_01.jpg", "img/dearny_collar-hm-doble-cadena_02.jpg", "img/dearny_collar-hm-doble-cadena_03.jpg"], "stock": 1}, {"id": "collar-hm-medalla", "desc": "Collar H&M dorado con cadena fina de bolitas y medalla redonda. Cierre con extensor regulable.", "name": "Collar medalla", "cat": "Accesorios", "price": 65000, "isNew": true, "photos": ["img/dearny_collar-hm-medalla_puesto.jpg", "img/dearny_collar-hm-medalla_01.jpg", "img/dearny_collar-hm-medalla_02.jpg", "img/dearny_collar-hm-medalla_03.jpg"], "stock": 1}, {"id": "collar-hm-perlas-y", "desc": "Collar H&M dorado en forma de Y, con perlitas a lo largo de la cadena. Largo y delicado, queda lindo con escote en V.", "name": "Collar perlas en Y", "cat": "Accesorios", "price": 99000, "isNew": true, "photos": ["img/dearny_collar-hm-perlas-y_puesto.jpg", "img/dearny_collar-hm-perlas-y_01.jpg", "img/dearny_collar-hm-perlas-y_02.jpg", "img/dearny_collar-hm-perlas-y_03.jpg"], "stock": 3}, {"id": "collar-hm-triple-cadena", "desc": "Collar H&M de tres vueltas en dorado, con cadenas de distintos eslabones y dijes. Cierre con extensor regulable.", "name": "Collar triple cadena", "cat": "Accesorios", "price": 109000, "isNew": true, "photos": ["img/dearny_collar-hm-triple-cadena_puesto.jpg", "img/dearny_collar-hm-triple-cadena_01.jpg", "img/dearny_collar-hm-triple-cadena_02.jpg"], "stock": 1}, {"id": "collar-hm-triple-colgante", "desc": "Collar H&M dorado de cadena fina con un racimo de dijes: medalla texturada, piedra rosada, perla y cuenta ámbar. Cierre con extensor regulable. Nuevo en su cartón.", "name": "Collar con dijes", "cat": "Accesorios", "price": 89000, "isNew": true, "photos": ["img/dearny_collar-hm-triple-colgante_puesto.jpg", "img/dearny_collar-hm-triple-colgante_01.jpg", "img/dearny_collar-hm-triple-colgante_02.jpg", "img/dearny_collar-hm-triple-colgante_03.jpg"], "stock": 1}, {"id": "cadena-hm-doble", "desc": "Collar H&M de dos cadenas finas en dorado: una tipo serpiente y otra de eslabones alargados (paperclip). Delicado y fácil de combinar. Nuevo en su cartón.", "name": "Cadena doble", "cat": "Accesorios", "price": 89000, "isNew": true, "photos": ["img/dearny_cadena-hm-doble_puesto.jpg", "img/dearny_cadena-hm-doble_01.jpg", "img/dearny_cadena-hm-doble_02.jpg"], "stock": 1}, {"id": "collar-primark-grueso-plateado", "desc": "Collar Primark plateado de eslabones gruesos y brillantes con forma de hoja. Cierre con mosquetón.", "name": "Collar grueso plateado", "cat": "Accesorios", "price": 95000, "isNew": true, "photos": ["img/dearny_collar-primark-grueso-plateado_puesto.jpg", "img/dearny_collar-primark-grueso-plateado_01.jpg", "img/dearny_collar-primark-grueso-plateado_02.jpg"], "stock": 1}, {"id": "brazalete-primark-coleen-dorado-martillado", "desc": "Brazalete Primark by Coleen, rígido y ancho, en dorado con terminación martillada. Abierto, se adapta a la muñeca.", "name": "Brazalete dorado martillado", "cat": "Accesorios", "price": 110000, "isNew": true, "photos": ["img/dearny_brazalete-primark-coleen-dorado-martillado_puesto.jpg", "img/dearny_brazalete-primark-coleen-dorado-martillado_01.jpg", "img/dearny_brazalete-primark-coleen-dorado-martillado_04.jpg"], "stock": 1}, {"id": "brazalete-primark-plateado-piedra-negra", "desc": "Brazalete Primark rígido y ancho en plateado brillante, con piedra ovalada negra al centro. Abierto, se adapta a la muñeca.", "name": "Brazalete plateado piedra negra", "cat": "Accesorios", "price": 110000, "isNew": true, "photos": ["img/dearny_brazalete-primark-plateado-piedra-negra_puesto.jpg", "img/dearny_brazalete-primark-plateado-piedra-negra_01.jpg", "img/dearny_brazalete-primark-plateado-piedra-negra_02.jpg", "img/dearny_brazalete-primark-plateado-piedra-negra_03.jpg"], "stock": 1}, {"id": "aritos-gap-dorados", "desc": "Set Gap de 6 pares de argollitas doradas: trenzadas, retorcidas, rectangulares tipo clip, triples y texturadas, en distintos tamaños.", "name": "Aritos Gap dorados", "cat": "Accesorios", "price": 109000, "isNew": true, "photos": ["img/dearny_aritos-gap-dorados_puesto.jpg", "img/dearny_aritos-gap-dorados_puesto2.jpg", "img/dearny_aritos-gap-dorados_01.jpg"], "stock": 1}, {"id": "aritos-gap-plateados", "desc": "Set Gap de 6 pares de argollitas plateadas: lisas, trenzadas, dobles y anchas, en distintos tamaños.", "name": "Aritos Gap plateados", "cat": "Accesorios", "price": 99000, "isNew": true, "photos": ["img/dearny_aritos-gap-plateados_puesto.jpg", "img/dearny_aritos-gap-plateados_puesto2.jpg", "img/dearny_aritos-gap-plateados_01.jpg", "img/dearny_aritos-gap-plateados_03.jpg"], "stock": 1}, {"id": "aros-gap-mix", "desc": "Set Gap de 6 pares de aros dorados: abridores con strass, bolitas doradas y perlitas, más argollas lisas, trenzadas y de perlitas.", "name": "Aros Gap mix", "cat": "Accesorios", "price": 99000, "isNew": true, "photos": ["img/dearny_aros-gap-mix_puesto.jpg", "img/dearny_aros-gap-mix_puesto2.jpg", "img/dearny_aros-gap-mix_01.jpg"], "stock": 1}, {"id": "aritos-gap-perlitas", "desc": "Set Gap de 6 pares de abridores: bolitas doradas, strass y perlas, cada uno en 2 tamaños.", "name": "Aritos Gap perlitas", "cat": "Accesorios", "price": 79000, "isNew": true, "photos": ["img/dearny_aritos-gap-perlitas_puesto.jpg", "img/dearny_aritos-gap-perlitas_puesto2.jpg", "img/dearny_aritos-gap-perlitas_01.jpg", "img/dearny_aritos-gap-perlitas_02.jpg"], "stock": 1}, {"id": "aros-jl-plateados", "desc": "Set JL de 9 pares de aros plateados: 6 pares de abridores con cubic zirconia (redondos y cuadrados, en 3 tamaños) y 3 pares de argollas grandes (lisas, texturadas y trenzadas).", "name": "Aros JL plateados", "cat": "Accesorios", "price": 49000, "isNew": true, "photos": ["img/dearny_aros-jl-plateados_puesto.jpg", "img/dearny_aros-jl-plateados_puesto2.jpg", "img/dearny_aros-jl-plateados_01.jpg", "img/dearny_aros-jl-plateados_03.jpg"], "stock": 1}, {"id": "aros-jl-dorados", "desc": "Set JL de 6 pares de aros dorados: 3 pares de abridores con cubic zirconia (gota, cuadrado y redondo) y 3 pares de argollas grandes (martillada, tipo cadena y lisa).", "name": "Aros JL dorados", "cat": "Accesorios", "price": 49000, "isNew": true, "photos": ["img/dearny_aros-jl-dorados_puesto.jpg", "img/dearny_aros-jl-dorados_puesto2.jpg", "img/dearny_aros-jl-dorados_01.jpg", "img/dearny_aros-jl-dorados_03.jpg"], "stock": 1}, {"id": "bata-primark-arandanos", "desc": "Bata Primark de polar súper suave, blanca con estampado de arándanos azules. Cuello chal, manga larga, dos bolsillos y cinturón para atar.", "name": "Bata arándanos", "cat": "Pijamas", "price": 149000, "isNew": true, "photos": ["img/dearny_bata-primark-arandanos_puesto.jpg", "img/dearny_bata-primark-arandanos_espalda.jpg", "img/dearny_bata-primark-arandanos_01.jpg", "img/dearny_bata-primark-arandanos_05.jpg", "img/dearny_bata-primark-arandanos_03.jpg", "img/dearny_bata-primark-arandanos_02.jpg"], "sizes": {"S": 1}, "sizeScale": "let"}, {"id": "pijama-disney-dalmatas", "desc": "Pijama Disney de 101 Dálmatas, 2 piezas: camisa manga larga con botones y pantalón largo. Gris melange con lunares negros y cachorros dálmatas. Ribete blanco. Polar suave.", "name": "Pijama Disney Dálmatas", "cat": "Pijamas", "price": 179000, "isNew": true, "photos": ["img/dearny_pijama-disney-dalmatas_puesto.jpg", "img/dearny_pijama-disney-dalmatas_espalda.jpg", "img/dearny_pijama-disney-dalmatas_01.jpg", "img/dearny_pijama-disney-dalmatas_02.jpg"], "sizeScale": "let", "sizes": {"S": 1}}, {"id": "pijama-primark-floral-rayas", "desc": "Pijama Primark Boyfriend, 2 piezas: camisa manga larga con botones y pantalón largo. Rayas verde salvia con flores y moños rosas. Ribete rosa. Polar suave.", "name": "Pijama floral rayas", "cat": "Pijamas", "price": 169000, "isNew": true, "photos": ["img/dearny_pijama-primark-floral-rayas_puesto.jpg", "img/dearny_pijama-primark-floral-rayas_espalda.jpg", "img/dearny_pijama-primark-floral-rayas_01.jpg", "img/dearny_pijama-primark-floral-rayas_02.jpg"], "sizeScale": "let", "sizes": {"S": 1}}, {"id": "remera-disney-dumbo", "desc": "Camisón Disney Dumbo, manga corta y corte holgado. Blanco con Dumbo en gris y orejas rosas. Algodón suave, ideal para dormir.", "name": "Camisón Disney Dumbo", "cat": "Pijamas", "price": 90000, "isNew": true, "photos": ["img/dearny_remera-disney-dumbo_puesto.jpg", "img/dearny_remera-disney-dumbo_espalda.jpg", "img/dearny_remera-disney-dumbo_01.jpg"], "sizes": {"M": 1}, "sizeScale": "let"}, {"id": "pijama-primark-cafe", "desc": "Pijama Primark Boyfriend, 2 piezas: camisa manga larga con botones y pantalón largo. Rayitas verde agua y blanco con dibujos de cafés. Ribete verde. Polar suave.", "name": "Pijama café", "cat": "Pijamas", "price": 169000, "isNew": true, "photos": ["img/dearny_pijama-primark-cafe_puesto.jpg", "img/dearny_pijama-primark-cafe_espalda.jpg", "img/dearny_pijama-primark-cafe_01.jpg"], "sizeScale": "let", "sizes": {"M": 1}}, {"id": "pijama-disney-bambi", "desc": "Pijama Disney Bambi, 2 piezas: remera manga larga con cuello redondo y pantalón largo. Crema con Bambi, Tambor, Flor y mariposas. Polar suave.", "name": "Pijama Disney Bambi", "cat": "Pijamas", "price": 159000, "isNew": true, "photos": ["img/dearny_pijama-disney-bambi_puesto.jpg", "img/dearny_pijama-disney-bambi_espalda.jpg", "img/dearny_pijama-disney-bambi_01.jpg", "img/dearny_pijama-disney-bambi_02.jpg"], "sizes": {"XS": 1}, "sizeScale": "let"}, {"id": "libro-caja-bbb-grande", "desc": "Caja decorativa con forma de libro, tamaño grande. Tapa forrada en tela con flores en marrón sobre fondo crema, cantos dorados que imitan las hojas de un libro e interior negro. Marca Bed Bath & Beyond. Ideal para guardar cosas y decorar una biblioteca o mesa.", "name": "Libro-caja floral grande Bed Bath & Beyond", "cat": "Casa", "price": 159000, "isNew": true, "photos": ["img/dearny_libro-caja-bbb-grande_01.jpg", "img/dearny_libro-caja-bbb-grande_ambiente3.jpg", "img/dearny_libro-caja-bbb-grande_ambiente.jpg", "img/dearny_libro-caja-bbb-grande_ambiente2.jpg", "img/dearny_libro-caja-bbb-grande_03.jpg", "img/dearny_libro-caja-bbb-grande_04.jpg", "img/dearny_libro-caja-bbb-set_01.jpg"], "stock": 1}, {"id": "libro-caja-bbb-chico", "desc": "Caja decorativa con forma de libro, tamaño chico. Tapa forrada en tela con flores en marrón sobre fondo crema, cantos dorados que imitan las hojas de un libro e interior negro. Marca Bed Bath & Beyond. Ideal para guardar joyas o cositas y decorar.", "name": "Libro-caja floral chico Bed Bath & Beyond", "cat": "Casa", "price": 129000, "isNew": true, "photos": ["img/dearny_libro-caja-bbb-chico_01.jpg", "img/dearny_libro-caja-bbb-chico_ambiente2.jpg", "img/dearny_libro-caja-bbb-chico_ambiente.jpg", "img/dearny_libro-caja-bbb-chico_02.jpg", "img/dearny_libro-caja-bbb-chico_03.jpg", "img/dearny_libro-caja-bbb-chico_04.jpg", "img/dearny_libro-caja-bbb-set_01.jpg"], "stock": 1}, {"id": "taza-new-york-skyline", "desc": "Taza de cerámica crema con el skyline de New York y la palabra NEW YORK en negro. Asa negra y borde negro. También dice New York por dentro.", "name": "Taza New York skyline", "cat": "Casa", "price": 85000, "isNew": true, "photos": ["img/dearny_taza-new-york-skyline_01.jpg", "img/dearny_taza-new-york-skyline_ambiente.jpg", "img/dearny_taza-new-york-skyline_02.jpg", "img/dearny_taza-new-york-skyline_04.jpg", "img/dearny_taza-new-york-skyline_07.jpg"], "stock": 3}, {"id": "vaso-termico-i-love-ny-blanco", "desc": "Vaso térmico I ♥ NY blanco, de acero inoxidable con tapa transparente. Mantiene frío y calor. Un clásico de New York.", "name": "Vaso térmico I ♥ NY blanco", "cat": "Casa", "price": 75000, "isNew": true, "photos": ["img/dearny_vaso-termico-i-love-ny-blanco_03.jpg", "img/dearny_vaso-termico-i-love-ny-blanco_ambiente.jpg", "img/dearny_vaso-termico-i-love-ny-blanco_01.jpg", "img/dearny_vaso-termico-i-love-ny-blanco_02.jpg", "img/dearny_vaso-termico-i-love-ny-blanco_09.jpg"], "stock": 2}, {"id": "vaso-termico-new-york-skyline", "desc": "Vaso térmico crema con el skyline de New York en negro. Acero inoxidable con tapa deslizable. Mantiene frío y calor.", "name": "Vaso térmico New York skyline", "cat": "Casa", "price": 69000, "isNew": true, "photos": ["img/dearny_vaso-termico-new-york-skyline_01.jpg", "img/dearny_vaso-termico-new-york-skyline_ambiente.jpg", "img/dearny_vaso-termico-new-york-skyline_02.jpg", "img/dearny_vaso-termico-new-york-skyline_03.jpg"], "stock": 3}, {"id": "pantuflas-muji-mostaza", "desc": "Pantuflas Muji de chenille de algodón en espiga mostaza, con interior acolchado del mismo tono. Suela antideslizante.", "name": "Pantuflas Muji mostaza", "cat": "Pantuflas", "price": 149000, "isNew": true, "photos": ["img/dearny_pantuflas-muji-mostaza_puesto.jpg", "img/dearny_pantuflas-muji-mostaza_01.jpg", "img/dearny_pantuflas-muji-mostaza_02.jpg", "img/dearny_pantuflas-muji-mostaza_03.jpg"], "sizeScale": "pant", "sizes": {"M": 1}}, {"id": "pantuflas-muji-gris-m", "desc": "Pantuflas Muji de chenille de algodón en espiga gris, con interior acolchado gris oscuro súper suave.", "name": "Pantuflas Muji gris", "cat": "Pantuflas", "price": 149000, "isNew": false, "photos": ["img/dearny_pantuflas-muji-gris-m_puesto.jpg", "img/dearny_pantuflas-muji-gris-m_01.jpg", "img/dearny_pantuflas-muji-gris-m_02.jpg", "img/dearny_pantuflas-muji-gris-m_03.jpg", "img/dearny_pantuflas-muji-gris-m_04.jpg", "img/dearny_pantuflas-muji-gris-m_07.jpg"], "sizeScale": "pant", "sizes": {"M": 1, "L": 1}}, {"id": "pantuflas-muji-verde", "desc": "Pantuflas Muji de chenille de algodón en espiga marrón, con interior acolchado verde oscuro. Suela antideslizante.", "name": "Pantuflas Muji verde", "cat": "Pantuflas", "price": 149000, "isNew": false, "photos": ["img/dearny_pantuflas-muji-verde_puesto.jpg", "img/dearny_pantuflas-muji-verde_01.jpg", "img/dearny_pantuflas-muji-verde_02.jpg", "img/dearny_pantuflas-muji-verde_03.jpg"], "sizeScale": "pant", "sizes": {"M": 1, "L": 1}}, {"id": "pantuflas-muji-tweed", "desc": "Pantuflas Muji de tweed gris jaspeado, con interior azul marino súper suave.", "name": "Pantuflas Muji tweed", "cat": "Pantuflas", "price": 149000, "isNew": false, "photos": ["img/dearny_pantuflas-muji-tweed_puesto.jpg", "img/dearny_pantuflas-muji-tweed_01.jpg"], "sizes": {"M": 1}, "sizeScale": "pant"}, {"id": "pantuflas-muji-tweed-rojo", "desc": "Pantuflas Muji de tweed rojo y crema, con interior bordó súper suave. Suela antideslizante.", "name": "Pantuflas Muji tweed rojo", "cat": "Pantuflas", "price": 149000, "isNew": false, "photos": ["img/dearny_pantuflas-muji-tweed-rojo_puesto.jpg", "img/dearny_pantuflas-muji-tweed-rojo_01.jpg", "img/dearny_pantuflas-muji-tweed-rojo_02.jpg", "img/dearny_pantuflas-muji-tweed-rojo_03.jpg"], "sizes": {"M": 1}, "sizeScale": "pant"}, {"id": "cartera-eva-azul", "desc": "Cartera tote impermeable de goma EVA, azul marino mate. Borde con ondas y dos asas largas para el hombro. Liviana y fácil de limpiar. Ideal para playa, pileta o el día a día.", "name": "Cartera EVA azul", "cat": "Carteras", "price": 249000, "isNew": true, "photos": ["img/dearny_cartera-eva-azul_puesto.jpg", "img/dearny_cartera-eva-azul_01.jpg", "img/dearny_cartera-eva-azul_02.jpg", "img/dearny_cartera-eva-azul_03.jpg", "img/dearny_cartera-eva-azul_04.jpg"], "stock": 1}, {"id": "cartera-eva-beige", "desc": "Cartera tote impermeable de goma EVA, beige piedra mate. Borde con ondas y dos asas largas para el hombro. Liviana y fácil de limpiar. Ideal para playa, pileta o el día a día.", "name": "Cartera EVA beige", "cat": "Carteras", "price": 249000, "isNew": false, "photos": ["img/dearny_cartera-eva-beige_puesto.jpg", "img/dearny_cartera-eva-beige_01.jpg", "img/dearny_cartera-eva-beige_02.jpg", "img/dearny_cartera-eva-beige_03.jpg"], "stock": 1}, {"id": "manoplas-cuisinart-espiga", "desc": "Pack de 2 mini manoplas de cocina Cuisinart, resistentes al calor. Tela en espiga gris. Sirven para la mano izquierda o derecha.", "name": "Manoplas Cuisinart espiga x2", "cat": "Casa", "price": 65000, "isNew": false, "photos": ["img/dearny_manoplas-cuisinart-espiga_puesto.jpg", "img/dearny_manoplas-cuisinart-espiga_ambiente.jpg", "img/dearny_manoplas-cuisinart-espiga_01.jpg", "img/dearny_manoplas-cuisinart-espiga_02.jpg"], "stock": 1}, {"id": "manoplas-cuisinart-floral", "desc": "Pack de 2 mini manoplas de cocina Cuisinart, resistentes al calor. Tela gris oscuro con estampado geométrico blanco, base de silicona antideslizante y tira de cuero para colgar.", "name": "Manoplas Cuisinart floral x2", "cat": "Casa", "price": 65000, "isNew": false, "photos": ["img/dearny_manoplas-cuisinart-floral_puesto.jpg", "img/dearny_manoplas-cuisinart-floral_ambiente.jpg", "img/dearny_manoplas-cuisinart-floral_01.jpg", "img/dearny_manoplas-cuisinart-floral_02.jpg", "img/dearny_manoplas-cuisinart-floral_03.jpg"], "stock": 1}, {"id": "manoplas-cuisinart-gris", "desc": "Pack de 2 mini manoplas de cocina Cuisinart, resistentes al calor. Tela gris jaspeada. Sirven para la mano izquierda o derecha.", "name": "Manoplas Cuisinart gris x2", "cat": "Casa", "price": 65000, "isNew": false, "photos": ["img/dearny_manoplas-cuisinart-gris_puesto.jpg", "img/dearny_manoplas-cuisinart-gris_ambiente.jpg", "img/dearny_manoplas-cuisinart-gris_01.jpg", "img/dearny_manoplas-cuisinart-gris_02.jpg"], "stock": 1}, {"id": "medias-cuddl-duds-x4", "desc": "Pack de 4 pares de medias Cuddl Duds Boot Crew, súper suaves y abrigadas. Una con guarda nórdica en marrón, rosa y crema, y tres lisas en crema, rosa y gris. Calzan del 35 al 41.", "name": "Medias Cuddl Duds boot crew x4", "cat": "Medias", "price": 79000, "isNew": true, "photos": ["img/dearny_medias-cuddl-duds-x4_puesto.jpg", "img/dearny_medias-cuddl-duds-x4_ambiente.jpg", "img/dearny_medias-cuddl-duds-x4_01.jpg", "img/dearny_medias-cuddl-duds-x4_02.jpg"], "stock": 1}, {"id": "medias-cuddl-duds-x4-rombos", "desc": "Pack de 4 pares de medias Cuddl Duds Boot Crew, súper suaves y abrigadas. Una con rombos y tres lisas en tonos crema y marrón. Calzan del 35 al 41.", "name": "Medias Cuddl Duds rombos x4", "cat": "Medias", "price": 79000, "isNew": true, "photos": ["img/dearny_medias-cuddl-duds-x4-rombos_puesto.jpg", "img/dearny_medias-cuddl-duds-x4-rombos_01.jpg", "img/dearny_medias-cuddl-duds-x4-rombos_02.jpg"], "stock": 1}, {"id": "medias-express-x6-marron", "desc": "Pack de 6 pares de medias Express de algodón, caña media. Tonos marrón, beige y crema, con textura trenzada. Calzan del 36 al 41.", "name": "Medias Express x6 marrón", "cat": "Medias", "price": 59000, "isNew": true, "photos": ["img/dearny_medias-express-x6-marron_puesto.jpg", "img/dearny_medias-express-x6-marron_01.jpg", "img/dearny_medias-express-x6-marron_02.jpg"], "stock": 1}, {"id": "medias-steve-madden-crew", "desc": "Pack de medias Steve Madden caña media, en negro, gris y blanco, con rombos, corazones y otros diseños. Calzan del 36 al 41.", "name": "Medias Steve Madden crew", "cat": "Medias", "price": 65000, "isNew": true, "photos": ["img/dearny_medias-steve-madden-crew_puesto.jpg", "img/dearny_medias-steve-madden-crew_01.jpg", "img/dearny_medias-steve-madden-crew_02.jpg", "img/dearny_medias-steve-madden-crew_03.jpg"], "stock": 1}, {"id": "medias-express-x6", "desc": "Pack de 6 pares de medias Express de algodón, caña media. Tonos negro, gris y crema, con textura trenzada. Calzan del 36 al 41.", "name": "Medias Express x6", "cat": "Medias", "price": 59000, "isNew": false, "photos": ["img/dearny_medias-express-x6_puesto.jpg", "img/dearny_medias-express-x6_01.jpg", "img/dearny_medias-express-x6_02.jpg"], "stock": 1}, {"id": "ojotas-calvin-klein-negras", "desc": "Ojotas Calvin Klein negras con el logo en blanco. Tiras negras con detalle metálico.", "name": "Ojotas Calvin Klein negras", "cat": "Calzado", "price": 89000, "isNew": true, "photos": ["img/dearny_ojotas-calvin-klein-negras_puesto.jpg", "img/dearny_ojotas-calvin-klein-negras_01.jpg", "img/dearny_ojotas-calvin-klein-negras_03.jpg", "img/dearny_ojotas-calvin-klein-negras_04.jpg"], "sizeScale": "shoe", "sizes": {"38": 1}}, {"id": "ojotas-tommy-hilfiger", "desc": "Ojotas Tommy Hilfiger con estampado monograma en negro y crema. Tiras negras con logo dorado.", "name": "Ojotas Tommy Hilfiger", "cat": "Calzado", "price": 89000, "isNew": false, "photos": ["img/dearny_ojotas-tommy-hilfiger_puesto.jpg", "img/dearny_ojotas-tommy-hilfiger_01.jpg", "img/dearny_ojotas-tommy-hilfiger_02.jpg"], "sizeScale": "shoe", "sizes": {"39": 1}}, {"id": "broche-twist", "desc": "Broche pinza Primark grande, con forma de lazo, en gris topo mate. Sujeta muy bien el pelo largo o grueso.", "name": "Broche twist", "cat": "Accesorios", "price": 45000, "isNew": false, "photos": ["img/dearny_broche-twist_puesto.jpg", "img/dearny_broche-twist_01.jpg", "img/dearny_broche-twist_02.jpg"], "stock": 1}, {"id": "broches-ovalados-x4", "desc": "Pack de 4 broches pinza Primark ovalados, en negro, gris oscuro, crema y marrón. Terminación mate.", "name": "Broches ovalados x4", "cat": "Accesorios", "price": 70000, "isNew": false, "photos": ["img/dearny_broches-ovalados-x4_puesto.jpg", "img/dearny_broches-ovalados-x4_01.jpg", "img/dearny_broches-ovalados-x4_02.jpg"], "stock": 1}, {"id": "broches-pinza-x4", "desc": "Pack de 4 broches pinza Primark: 2 negros y 2 carey. Tamaño mediano.", "name": "Broches pinza carey x4", "cat": "Accesorios", "price": 59000, "isNew": false, "photos": ["img/dearny_broches-pinza-x4_puesto.jpg", "img/dearny_broches-pinza-x4_01.jpg", "img/dearny_broches-pinza-x4_02.jpg"], "stock": 1}, {"id": "lentes-lectura-tahari-x3", "desc": "Pack de 3 anteojos de lectura Tahari, aumento +1.50. Armazones carey, bordó y negro. Lentes asféricos, resistentes a rayones.", "name": "Lentes de lectura Tahari x3", "cat": "Lentes", "price": 79000, "isNew": true, "photos": ["img/dearny_lentes-lectura-tahari-x3_01.jpg", "img/dearny_lentes-lectura-tahari-x3_02.jpg"], "stock": 1}, {"id": "lentes-lectura-jones-ny-x3", "desc": "Pack de 3 anteojos de lectura Jones New York, aumento +2.00. Armazones transparente, rosa y lila. Livianos y cómodos.", "name": "Lentes de lectura Jones New York x3", "cat": "Lentes", "price": 59000, "isNew": true, "photos": ["img/dearny_lentes-lectura-jones-ny-x3_01.jpg", "img/dearny_lentes-lectura-jones-ny-x3_02.jpg"], "stock": 1}, {"id": "lentes-lectura-miller-verde-x3", "desc": "Pack de 3 anteojos de lectura Miller, aumento +1.50. Dos armazones negros y uno carey. Lentes asféricos, resistentes a rayones.", "name": "Lentes de lectura Miller verde x3", "cat": "Lentes", "price": 59000, "isNew": true, "photos": ["img/dearny_lentes-lectura-miller-verde-x3_01.jpg", "img/dearny_lentes-lectura-miller-verde-x3_02.jpg"], "stock": 1}, {"id": "lentes-lectura-nicole-miller-studio-x3", "desc": "Pack de 3 anteojos de lectura Nicole Miller Studio, aumento +1.25. Armazones nude, bordó y carey. Lentes asféricos, resistentes a rayones.", "name": "Lentes de lectura Nicole Miller Studio x3", "cat": "Lentes", "price": 79000, "isNew": true, "photos": ["img/dearny_lentes-lectura-nicole-miller-studio-x3_01.jpg", "img/dearny_lentes-lectura-nicole-miller-studio-x3_02.jpg"], "stock": 1}, {"id": "baston-hersheys-kisses", "desc": "Bastón navideño de Hershey's relleno de chocolates Kisses envueltos en rojo, verde y plateado. Ideal para regalar o colgar en el árbol.", "name": "Bastón Hershey's Kisses", "cat": "Dulces", "price": 25000, "isNew": true, "photos": ["img/dearny_baston-hersheys-kisses_01.jpg", "img/dearny_baston-hersheys-kisses_03.jpg", "img/dearny_baston-hersheys-kisses_02.jpg"], "stock": 4}, {"id": "baston-mms-navidad", "desc": "Bastón navideño de M&M's relleno de confites de chocolate en rojo y verde. Ideal para regalar o colgar en el árbol.", "name": "Bastón M&M's", "cat": "Dulces", "price": 25000, "isNew": true, "photos": ["img/dearny_baston-mms-navidad_01.jpg", "img/dearny_baston-mms-navidad_02.jpg", "img/dearny_baston-mms-navidad_03.jpg"], "stock": 2}, {"id": "colitas-goody-claras-x30", "desc": "Pack de 30 gomitas Goody Ouchless en tonos rubios y castaños claros. No tiran ni dañan el pelo. Para todo tipo de pelo.", "name": "Gomitas Goody claras x30", "cat": "Accesorios", "price": 40000, "isNew": false, "photos": ["img/dearny_colitas-goody-claras-x30_puesto.jpg", "img/dearny_colitas-goody-claras-x30_01.jpg", "img/dearny_colitas-goody-claras-x30_02.jpg"], "stock": 1}, {"id": "colitas-goody-negras-x30", "desc": "Pack de 30 gomitas Goody Ouchless negras. No tiran ni dañan el pelo. Para todo tipo de pelo.", "name": "Gomitas Goody negras x30", "cat": "Accesorios", "price": 40000, "isNew": false, "photos": ["img/dearny_colitas-goody-negras-x30_puesto.jpg", "img/dearny_colitas-goody-negras-x30_01.jpg", "img/dearny_colitas-goody-negras-x30_02.jpg"], "stock": 1}, {"id": "colitas-goody-finas-x51", "desc": "Pack de 51 gomitas finas Goody Ouchless en tonos rubios y castaños. No tiran ni dañan el pelo. Para pelo fino.", "name": "Gomitas Goody finas x51", "cat": "Accesorios", "price": 40000, "isNew": false, "photos": ["img/dearny_colitas-goody-finas-x51_puesto.jpg", "img/dearny_colitas-goody-finas-x51_01.jpg", "img/dearny_colitas-goody-finas-x51_02.jpg"], "stock": 1}, {"id": "colitas-goody-finas-negras-x51", "desc": "Pack de 51 gomitas finas Goody Ouchless negras. No tiran ni dañan el pelo. Para pelo fino.", "name": "Gomitas Goody finas negras x51", "cat": "Accesorios", "price": 40000, "isNew": false, "photos": ["img/dearny_colitas-goody-finas-negras-x51_puesto2.jpg", "img/dearny_colitas-goody-finas-negras-x51_01.jpg", "img/dearny_colitas-goody-finas-negras-x51_02.jpg"], "stock": 1}, {"id": "colitas-goody-multicolor-x45", "desc": "Pack de 45 gomitas finas Goody en negro, marrón, beige y gris. No tiran ni dañan el pelo. Para pelo fino.", "name": "Gomitas Goody multicolor x45", "cat": "Accesorios", "price": 40000, "isNew": false, "photos": ["img/dearny_colitas-goody-multicolor-x45_puesto.jpg", "img/dearny_colitas-goody-multicolor-x45_01.jpg", "img/dearny_colitas-goody-multicolor-x45_02.jpg"], "stock": 1}, {"id": "colitas-goody-marrones-x10", "desc": "Pack de 10 gomitas Goody Comfortflex sin costura, en tonos marrones. Sujeción firme sin dañar el pelo.", "name": "Gomitas Goody marrones x10", "cat": "Accesorios", "price": 40000, "isNew": false, "photos": ["img/dearny_colitas-goody-marrones-x10_puesto.jpg", "img/dearny_colitas-goody-marrones-x10_01.jpg", "img/dearny_colitas-goody-marrones-x10_02.jpg"], "stock": 1}, {"id": "colitas-goody-forever-negras-x10", "desc": "Pack de 10 gomitas Goody Forever negras, 3 veces más resistentes. Larga duración, para todo tipo de pelo.", "name": "Gomitas Goody Forever negras x10", "cat": "Accesorios", "price": 40000, "isNew": false, "photos": ["img/dearny_colitas-goody-forever-negras-x10_puesto.jpg", "img/dearny_colitas-goody-forever-negras-x10_01.jpg", "img/dearny_colitas-goody-forever-negras-x10_02.jpg"], "stock": 1}, {"id": "colitas-goody-gruesas-negras-x8", "desc": "Pack de 8 gomitas Goody Comfortflex negras, anchas y sin costura. Para pelo grueso.", "name": "Gomitas Goody gruesas negras x8", "cat": "Accesorios", "price": 40000, "isNew": false, "photos": ["img/dearny_colitas-goody-gruesas-negras-x8_puesto.jpg", "img/dearny_colitas-goody-gruesas-negras-x8_01.jpg", "img/dearny_colitas-goody-gruesas-negras-x8_02.jpg"], "stock": 1}];
+const $=s=>document.querySelector(s);
+const money=n=>n==null?'Precio a confirmar':'$ '+n.toLocaleString('es-AR');
+const IG='https://ig.me/m/dear.newyork_';const waUrl=t=>IG;
+let cat='Todo', cart={}, view=null, img=0, sel=null;
+try{cart=JSON.parse(localStorage.getItem('dearny_cart')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('dearny_cart',JSON.stringify(cart))}catch(e){}};
+const SCALES={let:["XS","S","M","L","XL"],shoe:["35","36","37","38","39","40"],pant:["S","M","L"]};
+const szLabel=(p,s)=>s;
+const CUO_MIN=150000;
+const cuoTxt=v=>v>=CUO_MIN?'3 cuotas sin interés de '+money(Math.round(v/3)):'';
+const K=(id,s)=>s?id+'|'+s:id;
+const prod=id=>P.find(p=>p.id===id);
+const stockOf=(p,s)=>p.sizes?(p.sizes[s]||0):(p.stock==null?1:p.stock);
+const qIn=(p,s)=>cart[K(p.id,s)]||0;
+const hasStock=p=>p.sizes?Object.values(p.sizes).some(v=>v>0):stockOf(p)>0;
+const okSizes=p=>p.sizes?Object.keys(p.sizes).filter(s=>p.sizes[s]>0):[];
+const cntOf=p=>Object.keys(cart).filter(k=>k.split('|')[0]===p.id).reduce((a,k)=>a+cart[k],0);
+// limpiar carrito viejo
+Object.keys(cart).forEach(k=>{const [id,s]=k.split('|');const p=prod(id);if(!p||(p.sizes&&!s)||(!p.sizes&&s))delete cart[k];else if(cart[k]>stockOf(p,s))cart[k]=stockOf(p,s);if(cart[k]<=0)delete cart[k]});save();
+
+function renderFilters(){
+  $('#filters').innerHTML=CATS.map(c=>`<button class="pill" aria-pressed="${c===cat}" data-cat="${c}">${c}</button>`).join('');
+}
+function btnTxt(p){const c=cntOf(p);if(!hasStock(p))return 'Agotado';return c?'En el carrito ('+c+')':'Agregar al carrito'}
+function renderGrid(){
+  const list=P.filter(p=>cat==='Todo'||p.cat===cat);
+  $('#shownCount').textContent=list.length+(list.length===1?' producto':' productos');
+  $('#grid').innerHTML=list.map(p=>`<article class="card">
+<button class="ph" data-open="${p.id}" aria-label="Ver fotos de ${p.name}">
+<img src="${p.photos[0]}" alt="${p.name}" loading="lazy" width="600" height="600">
+${p.photos[1]?`<img class="alt" src="${p.photos[1]}" alt="" loading="lazy" width="600" height="600">`:''}
+${hasStock(p)?'':'<span class="soldtag">Agotado</span>'}
+</button>
+<div><div class="cat">${p.cat}</div><h3>${p.name}</h3><div class="price">${money(p.price)}</div><div class="cuo"${p.price>=CUO_MIN?'':' style="visibility:hidden"'}>${p.price>=CUO_MIN?cuoTxt(p.price):'·'}</div></div>
+<button class="btn line" data-add="${p.id}" ${hasStock(p)?'':'disabled'}>${btnTxt(p)}</button>
+</article>`).join('');
+}
+function totals(){
+  const items=Object.keys(cart).filter(k=>cart[k]>0).map(k=>{const [id,s]=k.split('|');return {k,s,p:prod(id),q:cart[k]}}).filter(i=>i.p);
+  const priced=items.every(i=>i.p.price!=null);
+  const sub=items.reduce((a,i)=>a+(i.p.price||0)*i.q,0);
+  return {items,sub,count:items.reduce((a,i)=>a+i.q,0),subTxt:items.length?(priced?money(sub):'A confirmar'):money(0)};
+}
+function renderCart(){
+  const t=totals();
+  $('#count').textContent=t.count;
+  $('#lines').innerHTML=t.items.length?t.items.map(({k,s,p,q})=>`<div class="line"><img src="${p.photos[0]}" alt=""><div style="flex:1;min-width:0"><b>${p.name}</b>${s?`<div class="muted" style="margin-top:4px">Talle ${szLabel(p,s)}</div>`:''}<div class="muted" style="margin-top:4px">${money(p.price)}</div><div class="qty"><button data-minus="${k}" aria-label="Restar uno">−</button><span>${q}</span><button data-plus="${k}" aria-label="Sumar uno" ${q>=stockOf(p,s)?'disabled':''}>+</button></div></div></div>`).join(''):'<p class="empty">Tu carrito está vacío.</p>';
+  $('#sub').textContent=t.subTxt; $('#tot').textContent=t.subTxt+' + entrega';
+  const cn=$('#cuoNote'); if(t.items.length&&t.sub>=CUO_MIN){cn.style.display='block';cn.textContent='Podés pagar con tarjeta o en 3 cuotas sin interés de '+money(Math.round(t.sub/3))+'.'}else if(t.items.length){cn.style.display='block';cn.textContent='Sumá '+money(CUO_MIN-t.sub)+' más y pagá con tarjeta o en 3 cuotas sin interés.'}else cn.style.display='none';
+  $('#toCheckout').disabled=!t.items.length; $('#toCheckout').style.opacity=t.items.length?1:.4;
+  updateSend();
+}
+function updateSend(){
+  const t=totals(); const retiro=document.querySelector('input[name=env]:checked').value==='retiro';
+  $('#addrWrap').style.display=retiro?'none':'flex';
+  const okMP=t.sub>=CUO_MIN, mpIn=document.querySelector('input[name=pago][value=mp]');
+  const cdIn=document.querySelector('input[name=pago][value=tarjeta]');
+  mpIn.disabled=cdIn.disabled=!okMP; $('#mpOpt').style.opacity=$('#cardOpt').style.opacity=okMP?1:.45;
+  if(!okMP&&(mpIn.checked||cdIn.checked))document.querySelector('input[name=pago][value=transf]').checked=true;
+  $('#cardLbl').textContent=okMP?'Tarjeta de crédito o débito · 1 pago (Mercado Pago)':'Tarjeta de crédito o débito (desde '+money(CUO_MIN)+')';
+  $('#mpLbl').textContent=okMP?'3 cuotas sin interés de '+money(Math.round(t.sub/3))+' (Mercado Pago)':'3 cuotas sin interés (desde '+money(CUO_MIN)+')';
+  const pv=document.querySelector('input[name=pago]:checked').value; const mp=pv==='mp'&&okMP, card=pv==='tarjeta'&&okMP;
+  $('#payBox').style.display=(mp||card)?'none':'';
+  $('#payHelp').textContent=(mp||card)?'Al tocar el botón copiamos tu pedido y se abre Instagram: pegalo en el chat y te mandamos el link de Mercado Pago para pagar'+(mp?' en 3 cuotas sin interés':' con tu tarjeta')+'. Cuando se acredita, te confirmamos y preparamos tu compra.':'Transferí el total al alias taza.verde.sol. Al tocar el botón copiamos tu pedido y se abre Instagram: pegalo en el chat junto con el comprobante y preparamos tu compra.';
+  const msg='¡Hola Dear NY! Quiero hacer este pedido:\n'+t.items.map(({s,p,q})=>`• ${q} x ${p.name}${s?' (talle '+szLabel(p,s)+')':''} (${money(p.price)})`).join('\n')+
+  '\nSubtotal: '+t.subTxt+'\nEntrega: '+(retiro?'Retiro en Recoleta':'Entrega en CABA: '+($('#fAddr').value||'[dirección]'))+
+  '\nPago: '+(mp?'Mercado Pago en 3 cuotas sin interés (mandame el link, porfa)':card?'Tarjeta en 1 pago por Mercado Pago (mandame el link, porfa)':'Transferencia')+'\nNombre: '+$('#fName').value+'\nTeléfono: '+$('#fPhone').value+((mp||card)?'':'\nTe mando el comprobante de la transferencia.');
+  window._order=msg;$('#send').href=IG;
+}
+function setQ(k,q){const [id,s]=k.split('|');const p=prod(id);if(!p)return;q=Math.min(q,stockOf(p,s));if(q<=0)delete cart[k];else cart[k]=q;save();renderCart();renderGrid();if(view)renderDetail();}
+function addOne(p,s){const k=K(p.id,s);if(qIn(p,s)>=stockOf(p,s))return false;setQ(k,qIn(p,s)+1);return true}
+function openOv(el){el.classList.add('open');document.body.style.overflow='hidden'}
+function closeOv(el){el.classList.remove('open');document.body.style.overflow=''}
+function step(s){['Cart','Checkout','Done'].forEach(k=>$('#step'+k).style.display=k===s?'flex':'none');$('#cTitle').textContent=s==='Checkout'?'CHECKOUT':s==='Done'?'LISTO':'TU CARRITO'}
+function openCart(){step('Cart');renderCart();openOv($('#cart'))}
+function renderDetail(){
+  const p=prod(view); if(!p) return;
+  $('#dCat').textContent=p.cat; $('#dName').textContent=p.name; $('#dPrice').innerHTML=money(p.price)+(p.price>=CUO_MIN?`<span class="cuo">${cuoTxt(p.price)}</span>`:''); $('#dDesc').textContent=p.desc||'';
+  $('#dMain').src=p.photos[img]; $('#dMain').alt=p.name;
+  const multi=p.photos.length>1; $('#dPrev').style.display=$('#dNext').style.display=multi?'':'none';
+  $('#dThumbs').innerHTML=multi?p.photos.map((s,i)=>`<button data-thumb="${i}" aria-label="Ver foto ${i+1}" aria-current="${i===img}"><img src="${s}" alt=""></button>`).join(''):'';
+  if(p.sizes){
+    if(!sel||!(p.sizes[sel]>0))sel=okSizes(p)[0]||null;
+    $('#dSizes').innerHTML=`<div class="eyebrow">Talle${sel?' · '+szLabel(p,sel):''}</div><div class="szrow">`+SCALES[p.sizeScale].map(z=>{const ok=(p.sizes[z]||0)>0;return `<button class="sz" data-size="${z}" aria-pressed="${z===sel}" ${ok?'':'disabled title="Sin stock"'} aria-label="Talle ${szLabel(p,z)}${ok?'':' sin stock'}">${z}</button>`}).join('')+`</div>`;
+    $('#dSizes').style.display='';
+  } else { $('#dSizes').innerHTML=''; $('#dSizes').style.display='none'; }
+  const s=p.sizes?sel:undefined, q=qIn(p,s), st=stockOf(p,s), b=$('#dAdd');
+  if(!hasStock(p)){b.textContent='Agotado';b.disabled=true}
+  else if(q>=st){b.textContent='En el carrito ('+q+') · no hay más stock';b.disabled=true}
+  else {b.textContent=q?'En el carrito ('+q+') · sumar otro':'Agregar al carrito';b.disabled=false}
+  $('#dAsk').href=waUrl('¡Hola Dear NY! Quería consultar por: '+p.name);
+}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-cat],[data-open],[data-add],[data-plus],[data-minus],[data-thumb],[data-close],[data-size]'); if(!t) return;
+  if(t.dataset.cat){cat=t.dataset.cat;renderFilters();renderGrid();}
+  else if(t.dataset.open){view=t.dataset.open;img=0;sel=null;renderDetail();openOv($('#detail'));}
+  else if(t.dataset.size){sel=t.dataset.size;renderDetail();}
+  else if(t.dataset.add){const p=prod(t.dataset.add);if(!p||!hasStock(p))return;
+    if(p.sizes){const ok=okSizes(p);if(ok.length!==1){view=p.id;img=0;sel=null;renderDetail();openOv($('#detail'));return}addOne(p,ok[0]);}
+    else addOne(p);
+    openCart();}
+  else if(t.dataset.plus){const [id,s]=t.dataset.plus.split('|');const p=prod(id);if(p)addOne(p,s)}
+  else if(t.dataset.minus){setQ(t.dataset.minus,(cart[t.dataset.minus]||0)-1)}
+  else if(t.dataset.thumb){img=+t.dataset.thumb;renderDetail();}
+  else if(t.hasAttribute('data-close')){closeOv(t.closest('.ov'))}
+});
+document.querySelectorAll('.ov').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)closeOv(o)}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.ov.open').forEach(closeOv);
+  if($('#detail').classList.contains('open')){const p=prod(view);if(e.key==='ArrowRight'){img=(img+1)%p.photos.length;renderDetail()}if(e.key==='ArrowLeft'){img=(img-1+p.photos.length)%p.photos.length;renderDetail()}}});
+$('#dPrev').onclick=()=>{const p=prod(view);img=(img-1+p.photos.length)%p.photos.length;renderDetail()};
+$('#dNext').onclick=()=>{const p=prod(view);img=(img+1)%p.photos.length;renderDetail()};
+$('#dAdd').onclick=()=>{const p=prod(view);if(!p)return;if(p.sizes&&!sel)return;if(addOne(p,p.sizes?sel:undefined)){closeOv($('#detail'));openCart()}};
+$('#openCart').onclick=openCart;
+$('#toCheckout').onclick=()=>{if(totals().items.length){step('Checkout');updateSend()}};
+$('#backCart').onclick=()=>step('Cart');
+$('#co').addEventListener('input',updateSend);
+$('#send').addEventListener('click',()=>{try{navigator.clipboard.writeText(window._order||'')}catch(e){}setTimeout(()=>step('Done'),300)});
+$('#finish').onclick=()=>{cart={};save();renderCart();renderGrid();closeOv($('#cart'))};
+renderFilters();renderGrid();renderCart();
+</script>
+</body>
+</html>
