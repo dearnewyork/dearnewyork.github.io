@@ -1,0 +1,35 @@
+name: Actualizar tienda
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version de la tienda
+        required: true
+        default: 1795976751-c040
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bajar la tienda
+        env:
+          V: ${{ inputs.version }}
+        run: |
+          set -e
+          B="https://2abe1277-e5aa-411f-b859-8e50e99890d4.frame.claudeusercontent.com/_f/$V/"
+          curl -fsSL --retry 3 "${B}gh/index.txt" -o index.html
+          curl -fsSL --retry 3 "${B}gh/files.txt" -o /tmp/files.txt
+          grep -q 'const P=' index.html
+          mkdir -p img
+          while read -r f; do
+            if [ -n "$f" ]; then curl -fsSL --retry 3 "$B$f" -o "$f"; fi
+          done < /tmp/files.txt
+          ls img | wc -l
+          touch .nojekyll
+          git config user.name "Dear NY"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Actualizar tienda $V" || echo "sin cambios"
+          git push
